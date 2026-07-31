@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca — CRUD REST</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Biblioteca — CRUD REST</h1>
+    <p>Express + File System (catalogo.json)</p>
+  </header>
+  <main>
+    <div class="cards">
+      <div class="card">
+        <h2>Libros</h2>
+        <p>Endpoints:</p>
+        <ul>
+          <li><code>GET</code> /libros</li>
+          <li><code>POST</code> /libros</li>
+          <li><code>PUT</code> /libros/:id</li>
+          <li><code>DELETE</code> /libros/:id</li>
+        </ul>
+        <a class="btn" href="libros.html">Ver catálogo</a>
+      </div>
+      <div class="card">
+        <h2>Buenas prácticas</h2>
+        <ul>
+          <li>Content-Type: application/json</li>
+          <li>Códigos: 200 · 201 · 400 · 404</li>
+          <li>Lectura/Escritura asíncrona (fs/promises)</li>
+          <li>Respuestas: <code>{ ok, data | mensaje }</code></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

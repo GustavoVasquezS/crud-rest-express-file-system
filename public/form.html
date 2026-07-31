@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Libro — Crear/Editar</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="titulo-pagina">Libro — Crear</h1>
+    <p id="subtitulo-pagina">POST /libros</p>
+  </header>
+  <main>
+    <a class="volver" href="libros.html">&larr; Volver al listado</a>
+    <br /><br />
+
+    <form class="tarjeta-form" id="form-libro">
+      <div class="campo">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" name="titulo" placeholder="Ej: Cien años de soledad" />
+      </div>
+      <div class="campo">
+        <label for="autor">Autor</label>
+        <input type="text" id="autor" name="autor" placeholder="Ej: Gabriel García Márquez" />
+      </div>
+      <div class="campo">
+        <label for="anio">Año</label>
+        <input type="number" id="anio" name="anio" placeholder="1967" />
+      </div>
+
+      <p class="mensaje-error" id="mensaje-error"></p>
+
+      <div class="acciones-form">
+        <button type="submit" class="btn">Guardar</button>
+        <a class="btn secundario" href="libros.html">Cancelar</a>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

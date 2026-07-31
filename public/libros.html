@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Libros — Biblioteca</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Libros</h1>
+    <p>GET /libros</p>
+  </header>
+  <main>
+    <div class="acciones-top">
+      <a class="volver" href="index.html">&larr; Volver</a>
+      <a class="btn" href="form.html">Nuevo libro</a>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Título</th>
+          <th>Autor</th>
+          <th>Año</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="cuerpo-tabla"></tbody>
+    </table>
+    <p id="mensaje-vacio" class="vacio" hidden>No hay libros cargados todavía.</p>
+    <p id="mensaje-error" class="mensaje-error"></p>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/libros.js"></script>
+</body>
+</html>
